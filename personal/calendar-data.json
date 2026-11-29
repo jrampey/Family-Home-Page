@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T01:15:59.634Z",
+  "updated": "2026-11-29T10:24:19.605Z",
   "timeZone": "America/New_York",
   "events": [
     {
-      "title": "THANKSGIVING BREAK",
-      "start": "2026-11-23T05:00:00.000Z",
-      "end": "2026-11-28T05:00:00.000Z",
-      "allDay": true
+      "title": "Cheer",
+      "start": "2026-11-30T23:00:00.000Z",
+      "end": "2026-12-01T00:30:00.000Z",
+      "allDay": false
     }
   ]
 }
