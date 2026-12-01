@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:04:46.190Z",
+  "updated": "2026-12-01T19:16:58.540Z",
   "timeZone": "America/New_York",
   "events": [
     {
@@ -12,6 +12,12 @@
       "title": "Endo",
       "start": "2026-12-01T19:50:00.000Z",
       "end": "2026-12-01T23:00:00.000Z",
+      "allDay": false
+    },
+    {
+      "title": "Make up tumble class",
+      "start": "2026-12-02T23:00:00.000Z",
+      "end": "2026-12-03T00:00:00.000Z",
       "allDay": false
     }
   ]
