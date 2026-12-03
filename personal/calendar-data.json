@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-02T16:06:46.428Z",
+  "updated": "2026-12-03T18:09:53.301Z",
   "timeZone": "America/New_York",
   "events": [
-    {
-      "title": "Endo",
-      "start": "2026-12-01T19:50:00.000Z",
-      "end": "2026-12-01T23:00:00.000Z",
-      "allDay": false
-    },
     {
       "title": "Make up tumble class",
       "start": "2026-12-02T23:00:00.000Z",
@@ -24,6 +18,12 @@
       "title": "Cheer",
       "start": "2026-12-03T23:00:00.000Z",
       "end": "2026-12-04T00:30:00.000Z",
+      "allDay": false
+    },
+    {
+      "title": "Homeschool Group - Waxhaw",
+      "start": "2026-12-04T18:00:00.000Z",
+      "end": "2026-12-04T20:00:00.000Z",
       "allDay": false
     }
   ]
