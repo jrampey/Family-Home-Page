@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-03T18:09:53.301Z",
+  "updated": "2026-12-04T09:41:05.971Z",
   "timeZone": "America/New_York",
   "events": [
-    {
-      "title": "Make up tumble class",
-      "start": "2026-12-02T23:00:00.000Z",
-      "end": "2026-12-03T00:00:00.000Z",
-      "allDay": false
-    },
     {
       "title": "Tumble",
       "start": "2026-12-03T22:00:00.000Z",
