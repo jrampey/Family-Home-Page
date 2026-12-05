@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-05T01:47:45.841Z",
+  "updated": "2026-12-05T10:42:15.607Z",
   "timeZone": "America/New_York",
   "events": [
-    {
-      "title": "Tumble",
-      "start": "2026-12-03T22:00:00.000Z",
-      "end": "2026-12-03T23:00:00.000Z",
-      "allDay": false
-    },
-    {
-      "title": "Cheer",
-      "start": "2026-12-03T23:00:00.000Z",
-      "end": "2026-12-04T00:30:00.000Z",
-      "allDay": false
-    },
     {
       "title": "Homeschool Group - Waxhaw",
       "start": "2026-12-04T18:00:00.000Z",
